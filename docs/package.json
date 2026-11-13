@@ -3,9 +3,9 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev": "astro dev",
-    "start": "astro dev",
-    "build": "node scripts/generate-changelog.mjs && astro build",
+    "dev": "node init && astro dev",
+    "start": "node init && astro dev",
+    "build": "node init && node scripts/generate-changelog.mjs && astro build",
     "preview": "astro preview",
     "astro": "astro"
   },
